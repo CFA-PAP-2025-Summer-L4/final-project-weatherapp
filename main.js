@@ -313,11 +313,11 @@ function formatHour(h) {
 
 // 5-Day Forecast
 const apiKey = "30479ac799194889b47204401253107";
-const baseUrl = "http://api.weatherapi.com/v1";
+const baseUrl = "https://api.weatherapi.com/v1";
 const forecast = "/forecast.json"
 
 async function getForecast(city) {
-    const finalUrl = baseUrl + forecast + "?key=" + weatherApiKey + "&q=" + city + "&days=5";
+    const finalUrl = baseUrl + forecast + "?key=" + weatherApiKey + "&q=" + city + "&days=3";
 
     try {
         let forecast = await fetch(finalUrl);
